@@ -1,0 +1,16 @@
+{
+  "name": "video_info",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "George M. Salayka",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "electron": "electron .",
+    "dev": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^45.6.2"
+  }
+}
