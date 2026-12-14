@@ -7,7 +7,7 @@
     <h1>Video Info</h1>
     <form>
         <div>
-            <label>
+            <label for="">
                 Select a Video
             </label>
             <input type="file" accept="video/*">
@@ -17,10 +17,13 @@
 </body>
 </html>
 <script>
-    document.querySelector('form').addEventListener('submit',
-        (event) => {
+    const electron = require('electron');
+    const {ipcRenderer} = electron;
+    document.querySelector('form').addEventListener('submit', 
+        (event) =>{
             event.preventDefault();
-            const file = document.querySelector('input').files[0];
+            const {path} = document.querySelector('input').files[0];
+            ipcRenderer.send('video:submit', path);
         }
     );
 </script>
