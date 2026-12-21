@@ -33,3 +33,8 @@
             console.log("Selected File: ", filePath);
         }
     });
+
+    ipcRenderer.on('video:durationAnalyzed', (event, duration)=>{
+        document.getElementById('results').textContent = `Sadhi's video is ${duration.toFixed(2)} seconds long`;
+    });
+</script>
